@@ -1,22 +1,24 @@
 {
-    "latest": "1.2.0",
-    "minimumRequired": "1.2.0",
-    "url": "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.0/GongChaKiosk-1.2.0-windows.exe",
-    "sha256": "bcb0bb590ec77e16cdcd96a79b25738b6825052af6ada23b78881e307a2e7ad6",
-    "size": 343935186,
-    "force": true,
-    "releaseNotes": {
-        "th": "1.2.0 ตัวจริง: ตัวดาวน์โหลดอัปเดตใช้ WinHTTP/Schannel ของ Windows แก้ CERTIFICATE_VERIFY_FAILED ตอนโหลดจาก release-assets + ปรับรอบเช็คอัปเดต",
-        "en": "1.2.0 Stable: native WinHTTP/Schannel updater transport fixes CERTIFICATE_VERIFY_FAILED on release-assets downloads + check scheduler rework"
-    },
-    "releasedAt": "2026-10-02T06:56:19Z",
-    "video": {
-        "default": {
-            "version": "2026-11-18",
-            "url": "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-11-18/kiosk-biscoff-order-famous-17-11-26.mp4",
-            "sha256": "b5f8573bbc6ac36673abf3008ff8b613f0251d39f6281f2bc6d3b4d955722576",
-            "size": 29937410
-        },
-        "branches": {}
-    }
+    "latest":  "1.2.6",
+    "minimumRequired":  "1.2.6",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.6/GongChaKiosk-1.2.6-windows.exe",
+    "sha256":  "36ce7415afcfe70004e95990245e80ee636a170344ec2616ad66592be1289b76",
+    "size":  343943782,
+    "force":  true,
+    "releaseNotes":  {
+                         "th":  "Stable 1.2.6: อัปเดตชุดฟีเจอร์จาก internal ล่าสุด",
+                         "en":  "Stable 1.2.6: latest internal feature set"
+                     },
+    "releasedAt":  "2026-11-30T15:56:51Z",
+    "video":  {
+                  "default":  {
+                                  "version":  "2026-11-18",
+                                  "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-11-18/kiosk-biscoff-order-famous-17-11-26.mp4",
+                                  "sha256":  "b5f8573bbc6ac36673abf3008ff8b613f0251d39f6281f2bc6d3b4d955722576",
+                                  "size":  29937410
+                              },
+                  "branches":  {
+
+                               }
+              }
 }
