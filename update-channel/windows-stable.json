@@ -12,10 +12,10 @@
     "releasedAt":  "2026-12-15T16:24:30Z",
     "video":  {
                   "default":  {
-                                  "version":  "2026-11-18",
-                                  "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-11-18/kiosk-biscoff-order-famous-17-11-26.mp4",
-                                  "sha256":  "b5f8573bbc6ac36673abf3008ff8b613f0251d39f6281f2bc6d3b4d955722576",
-                                  "size":  29937410
+                                  "version":  "2026-12-13",
+                                  "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-12-13/kiosk-welcome-2026-12-13.mp4",
+                                  "sha256":  "a60db5faf8b39270cccc588fb291405951c5b77bd7b15d192bd93a2aa4ba7810",
+                                  "size":  38669090
                               },
                   "branches":  {
 
