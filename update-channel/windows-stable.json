@@ -1,15 +1,15 @@
 {
-    "latest":  "1.2.6",
-    "minimumRequired":  "1.2.6",
-    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.6/GongChaKiosk-1.2.6-windows.exe",
-    "sha256":  "36ce7415afcfe70004e95990245e80ee636a170344ec2616ad66592be1289b76",
-    "size":  343943782,
+    "latest":  "1.2.7",
+    "minimumRequired":  "1.2.7",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.7/GongChaKiosk-1.2.7-windows.exe",
+    "sha256":  "34fc031ea918403651fc4e19db08b8748beeaddc675283a62be9ebc506e43a72",
+    "size":  343939731,
     "force":  true,
     "releaseNotes":  {
-                         "th":  "Stable 1.2.6: อัปเดตชุดฟีเจอร์จาก internal ล่าสุด",
-                         "en":  "Stable 1.2.6: latest internal feature set"
+                         "th":  "Stable 1.2.7: ปรับปรุงระบบเสียงเมนูและใบเสร็จ",
+                         "en":  "Stable 1.2.7: update menu and receipt sound behavior"
                      },
-    "releasedAt":  "2026-11-30T15:56:51Z",
+    "releasedAt":  "2026-12-15T16:24:30Z",
     "video":  {
                   "default":  {
                                   "version":  "2026-11-18",
