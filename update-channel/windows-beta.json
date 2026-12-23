@@ -1,15 +1,15 @@
 {
-    "latest":  "1.2.2",
-    "minimumRequired":  "1.2.2",
-    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-beta-v1.2.2/GongChaKiosk-1.2.2-beta-windows.exe",
-    "sha256":  "5ea878a859b103065a0533dbb8b4b1c2fb921929a9ef81268bd95beb05b7420b",
-    "size":  343933324,
+    "latest":  "1.2.8",
+    "minimumRequired":  "1.2.8",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-beta-v1.2.8/GongChaKiosk-1.2.8-beta-windows.exe",
+    "sha256":  "357de21e314d8c36460d2a0660e414e8674739e07eb0a32935c2d7d55c240ec1",
+    "size":  316148038,
     "force":  true,
     "releaseNotes":  {
-                         "th":  "Beta 1.2.2: ตัวดาวน์โหลด WinHTTP/Schannel + เปิด auto update + VDO 2026-10-05",
-                         "en":  "Beta 1.2.2: WinHTTP/Schannel transport + auto update on + video 2026-10-05"
+                         "th":  "แก้ไขเงื่อนไข bundle set",
+                         "en":  "Fix bundle set condition"
                      },
-    "releasedAt":  "2026-10-05T08:57:45Z",
+    "releasedAt":  "2026-12-23T06:48:56Z",
     "video":  {
                   "default":  {
                                   "version":  "2026-12-22",
