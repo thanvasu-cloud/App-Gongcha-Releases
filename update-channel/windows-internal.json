@@ -1,15 +1,15 @@
 {
-    "latest":  "1.2.6",
-    "minimumRequired":  "1.2.6",
-    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-internal-v1.2.6/GongChaKiosk-1.2.6-internal-windows.exe",
-    "sha256":  "c900672151b6f38db7d475c5c00b3225ec504b0ef0980dc5115e829102a50287",
-    "size":  343950365,
+    "latest":  "1.2.8",
+    "minimumRequired":  "1.2.8",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-internal-v1.2.8/GongChaKiosk-1.2.8-internal-windows.exe",
+    "sha256":  "88c95b76e7e25e638144464f9b669ff59c052c2ff7ea36ade3fce91f78abef95",
+    "size":  316146845,
     "force":  true,
     "releaseNotes":  {
-                         "th":  "Internal 1.2.6: รองรับคูปองส่วนลดตามไซซ์เครื่องดื่ม (SIZE:S) โดยไม่กระทบกฎเดิม",
-                         "en":  "Internal 1.2.6: Add size-specific drink coupon discounts while preserving existing rules"
+                         "th":  "แก้ไขเงื่อนไข bundle set",
+                         "en":  "Fix bundle set condition"
                      },
-    "releasedAt":  "2026-11-25T16:01:51Z",
+    "releasedAt":  "2026-12-23T06:12:36Z",
     "video":  {
                   "default":  {
                                   "version":  "2026-12-22",
