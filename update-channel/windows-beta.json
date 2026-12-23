@@ -1,15 +1,15 @@
 {
-    "latest":  "1.2.8",
-    "minimumRequired":  "1.2.8",
-    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-beta-v1.2.8/GongChaKiosk-1.2.8-beta-windows.exe",
-    "sha256":  "357de21e314d8c36460d2a0660e414e8674739e07eb0a32935c2d7d55c240ec1",
-    "size":  316148038,
+    "latest":  "1.2.9",
+    "minimumRequired":  "1.2.9",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-beta-v1.2.9/GongChaKiosk-1.2.9-beta-windows.exe",
+    "sha256":  "a007dbd08f602900374fed7c027243ef769fee1a0dd139247c00da72ee4d9b9f",
+    "size":  316147320,
     "force":  true,
     "releaseNotes":  {
                          "th":  "แก้ไขเงื่อนไข bundle set",
                          "en":  "Fix bundle set condition"
                      },
-    "releasedAt":  "2026-12-23T06:48:56Z",
+    "releasedAt":  "2026-12-23T07:01:59Z",
     "video":  {
                   "default":  {
                                   "version":  "2026-12-22",
