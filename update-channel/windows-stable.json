@@ -1,15 +1,15 @@
 {
-    "latest":  "1.2.7",
-    "minimumRequired":  "1.2.7",
-    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.7/GongChaKiosk-1.2.7-windows.exe",
-    "sha256":  "34fc031ea918403651fc4e19db08b8748beeaddc675283a62be9ebc506e43a72",
-    "size":  343939731,
+    "latest":  "1.2.9",
+    "minimumRequired":  "1.2.9",
+    "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/windows-v1.2.9/GongChaKiosk-1.2.9-windows.exe",
+    "sha256":  "60651ebc1ae678e8d1cf72f64d8eebad7b9d45a4d3ae3f8d441f5f482df4e835",
+    "size":  343940133,
     "force":  true,
     "releaseNotes":  {
-                         "th":  "Stable 1.2.7: ปรับปรุงระบบเสียงเมนูและใบเสร็จ",
-                         "en":  "Stable 1.2.7: update menu and receipt sound behavior"
+                         "th":  "Stable 1.2.9: แก้ไขเงื่อนไข bundle set",
+                         "en":  "Stable 1.2.9: Fix bundle set condition"
                      },
-    "releasedAt":  "2026-12-15T16:24:30Z",
+    "releasedAt":  "2026-12-23T16:47:16Z",
     "video":  {
                   "default":  {
                                   "version":  "2026-12-23",
