@@ -12,10 +12,10 @@
     "releasedAt":  "2026-12-15T16:24:30Z",
     "video":  {
                   "default":  {
-                                  "version":  "2026-12-22",
-                                  "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-12-22/kiosk-welcome-2026-12-22.mp4",
-                                  "sha256":  "62344fc731d08f0ac6d682d9c596667abaf3a54baefc97d92ea27e308ac5f207",
-                                  "size":  833373
+                                  "version":  "2026-12-23",
+                                  "url":  "https://github.com/thanvasu-cloud/App-Gongcha-Releases/releases/download/media-2026-12-23/kiosk-welcome-2026-12-23.mp4",
+                                  "sha256":  "6708beeff1a2dceedc0037122a11a244f534ef4ea8194b1b2cbf7f69deceec3c",
+                                  "size":  6660111
                               },
                   "branches":  {
 
